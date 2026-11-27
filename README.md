@@ -4,7 +4,7 @@ An interactive, browser-based physics simulation of **1D elastic collisions** be
 
 ## Demo
 
-![1D Elastic Collision Simulator](screenshots/simulator.png)
+![1D Elastic Collision Simulator](simulator.png)
 
 Open `index.html` in any modern browser to run the simulation. No build tools or external dependencies are required.
 
