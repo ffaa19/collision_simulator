@@ -44,20 +44,18 @@ No server or installation is required. The simulation runs entirely in the brows
 
 ## Physics Model
 
-The simulator models one-dimensional elastic collisions between two blocks of masses \(m_1\) and \(m_2\), with initial velocities \(u_1\) and \(u_2\).
+The simulator models one-dimensional elastic collisions between two blocks of masses $m_1$ and $m_2$, with initial velocities $u_1$ and $u_2$.
 
 ### Elastic Collision Equations
 
 The post-collision velocities are calculated using:
 
 $$
-v_1 = \frac{m_1-m_2}{m_1+m_2}u_1
-+ \frac{2m_2}{m_1+m_2}u_2
+v_1 = \frac{m_1 - m_2}{m_1 + m_2}u_1 + \frac{2m_2}{m_1 + m_2}u_2
 $$
 
 $$
-v_2 = \frac{2m_1}{m_1+m_2}u_1
-+ \frac{m_2-m_1}{m_1+m_2}u_2
+v_2 = \frac{2m_1}{m_1 + m_2}u_1 + \frac{m_2 - m_1}{m_1 + m_2}u_2
 $$
 
 ### Physical Quantities
