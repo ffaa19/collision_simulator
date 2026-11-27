@@ -44,7 +44,7 @@ No server or installation is required. The simulation runs entirely in the brows
 
 ## Physics Model
 
-The simulator models one-dimensional elastic collisions between two blocks of masses $m_1$ and $m_2$, with initial velocities \(u_1\) and \(u_2\).
+The simulator models one-dimensional elastic collisions between two blocks of masses \(m_1\) and \(m_2\), with initial velocities \(u_1\) and \(u_2\).
 
 ### Elastic Collision Equations
 
